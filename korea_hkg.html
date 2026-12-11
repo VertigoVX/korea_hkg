@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Korea 2027 · Seoul · Busan · Jeju · Hong Kong</title>
+<title>Korea 2027 · Seoul · Gyeongju · Busan · Jeju · Hong Kong</title>
 <style>
   :root {
     --bg: #000;
@@ -84,7 +84,7 @@
   .route { display: flex; flex-direction: column; width: 100%; max-width: 440px; margin-top: 2rem; position: relative; }
   .route::before {
     content: ""; position: absolute; left: 11px; top: 46px; bottom: 46px; width: 2px;
-    background: linear-gradient(180deg, #7b6cff, #2ea8ff, #ff9f0a, #ff375f);
+    background: linear-gradient(180deg, #7b6cff, #bf5af2, #2ea8ff, #ff9f0a, #ff375f, #30d158);
     transform-origin: top; transform: scaleY(0); transition: transform 1.4s var(--ease) .4s;
   }
   .slide.active .route::before { transform: none; }
@@ -123,6 +123,7 @@
 
   /* ---------- Stays ---------- */
   .stays { display: grid; grid-template-columns: 1fr; gap: 12px; width: 100%; max-width: 1320px; margin-top: 1.6rem; }
+  .stays.n1 { max-width: 420px; }
   .stay {
     display: flex; flex-direction: column; padding: 1.1rem 1.2rem 1.15rem; border-radius: 22px;
     background: var(--card); border: 1px solid var(--card-border); text-decoration: none;
@@ -220,7 +221,7 @@
     .swipe { display: none; }
 
     .route { flex-direction: row; max-width: 1200px; margin-top: 4rem; }
-    .route::before { left: 12.5%; right: 12.5%; top: 11px; bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, #7b6cff, #2ea8ff, #ff9f0a, #ff375f); transform-origin: left; transform: scaleX(0); }
+    .route::before { left: 8.333%; right: 8.333%; top: 11px; bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, #7b6cff, #bf5af2, #2ea8ff, #ff9f0a, #ff375f, #30d158); transform-origin: left; transform: scaleX(0); }
     .stop { flex: 1; display: block; text-align: center; padding: 0 1rem; }
     .stop .dot { margin: 0 auto 1.6rem; }
     .stop .city { font-size: clamp(26px, 2.6vw, 40px); }
@@ -288,21 +289,23 @@
   <section class="slide hero" style="--g1:#5e3bff;--g2:#ff2d78;">
     <div class="eyebrow r" style="--accent:#ff6fa3">A two-week journey</div>
     <h1 class="r"><span class="grad" style="--c1:#fff;--c2:#ff9ac1">Korea.</span></h1>
-    <p class="sub r">Seoul, Busan and Jeju, with an encore in Hong Kong.</p>
-    <div class="dates r"><span class="pill">07 – 22 Oct 2027</span><span class="pill">15 nights</span><span class="pill">4 travellers</span></div>
-    <div class="hangul r">서울 · 부산 · 제주 · 香港</div>
+    <p class="sub r">Seoul, Gyeongju, Busan and Jeju, with an encore in Hong Kong.</p>
+    <div class="dates r"><span class="pill">05 – 24 Oct 2027</span><span class="pill">17 nights</span><span class="pill">4 travellers</span></div>
+    <div class="hangul r">서울 · 경주 · 부산 · 제주 · 香港</div>
     <div class="swipe r">Swipe to explore <b>→</b></div>
   </section>
 
   <!-- 2. Route -->
   <section class="slide" style="--g1:#2b2bff;--g2:#00a2ff;">
     <div class="eyebrow r" style="--accent:#64b5ff">The route</div>
-    <h2 class="r">Four cities.<br><span class="grad" style="--c1:#7b6cff;--c2:#ff375f">One unforgettable loop.</span></h2>
+    <h2 class="r">Five cities.<br><span class="grad" style="--c1:#7b6cff;--c2:#ff375f">One unforgettable loop.</span></h2>
     <div class="route r">
-      <div class="stop" style="--c:#7b6cff"><div class="dot"></div><div class="city">Seoul</div><div class="local">서울</div><div class="when">08 – 12 Oct</div><div class="nights">4<small>nights</small></div></div>
-      <div class="stop" style="--c:#2ea8ff"><div class="dot"></div><div class="city">Busan</div><div class="local">부산</div><div class="when">12 – 15 Oct</div><div class="nights">3<small>nights</small></div></div>
-      <div class="stop" style="--c:#ff9f0a"><div class="dot"></div><div class="city">Jeju</div><div class="local">제주</div><div class="when">15 – 18 Oct</div><div class="nights">3<small>nights</small></div></div>
-      <div class="stop" style="--c:#ff375f"><div class="dot"></div><div class="city">Hong Kong</div><div class="local">香港</div><div class="when">18 – 22 Oct</div><div class="nights">4<small>nights</small></div></div>
+      <div class="stop" style="--c:#7b6cff"><div class="dot"></div><div class="city">Seoul</div><div class="local">서울</div><div class="when">06 – 10 Oct</div><div class="nights">4<small>nights</small></div></div>
+      <div class="stop" style="--c:#bf5af2"><div class="dot"></div><div class="city">Gyeongju</div><div class="local">경주</div><div class="when">10 – 13 Oct</div><div class="nights">3<small>nights</small></div></div>
+      <div class="stop" style="--c:#2ea8ff"><div class="dot"></div><div class="city">Busan</div><div class="local">부산</div><div class="when">13 – 16 Oct</div><div class="nights">3<small>nights</small></div></div>
+      <div class="stop" style="--c:#ff9f0a"><div class="dot"></div><div class="city">Jeju</div><div class="local">제주</div><div class="when">16 – 19 Oct</div><div class="nights">3<small>nights</small></div></div>
+      <div class="stop" style="--c:#ff375f"><div class="dot"></div><div class="city">Hong Kong</div><div class="local">香港</div><div class="when">19 – 23 Oct</div><div class="nights">4<small>nights</small></div></div>
+      <div class="stop" style="--c:#30d158"><div class="dot"></div><div class="city">Singapore</div><div class="local">新加坡</div><div class="when">23 – 24 Oct</div><div class="nights">✈<small>layover</small></div></div>
     </div>
   </section>
 
@@ -315,7 +318,7 @@
 
   <!-- 4. Seoul -->
   <section class="slide city-hero" style="--g1:#5b2bff;--g2:#ff2d95;">
-    <div class="eyebrow r" style="--accent:#b49cff">08 – 12 October · 4 nights</div>
+    <div class="eyebrow r" style="--accent:#b49cff">06 – 10 October · 4 nights</div>
     <h1 class="r"><span class="grad" style="--c1:#c7b8ff;--c2:#ff5fa8">Seoul.</span></h1>
     <p class="sub r">Neon nights in Gangnam, palaces by day, and a day trip to the edge of the DMZ.</p>
     <div class="facts r">
@@ -332,28 +335,47 @@
     <div class="r" data-stays="seoul"></div>
   </section>
 
-  <!-- 6. Busan -->
+  <!-- 6. Gyeongju -->
+  <section class="slide city-hero" style="--g1:#7a2bd6;--g2:#d68a00;">
+    <div class="eyebrow r" style="--accent:#d0a2ff">10 – 13 October · 3 nights</div>
+    <h1 class="r"><span class="grad" style="--c1:#e3c6ff;--c2:#ffc266">Gyeongju.</span></h1>
+    <p class="sub r">The ancient Silla capital. Royal tombs, Bulguksa Temple and lantern-lit Woljeong Bridge.</p>
+    <div class="facts r">
+      <div class="fact"><b>경주</b><span>Museum without walls</span></div>
+      <div class="fact"><b>~2h</b><span>KTX from Seoul</span></div>
+      <div class="fact"><b>1</b><span>Stay option</span></div>
+    </div>
+  </section>
+
+  <!-- 7. Gyeongju stays -->
+  <section class="slide" style="--g1:#5c1fa8;--g2:#a86a00;--accent:#d0a2ff">
+    <div class="eyebrow r">Where to stay · Gyeongju</div>
+    <h2 class="r">A thousand years old.</h2>
+    <div class="r" data-stays="gyeongju"></div>
+  </section>
+
+  <!-- 8. Busan -->
   <section class="slide city-hero" style="--g1:#0050d6;--g2:#00c7be;">
-    <div class="eyebrow r" style="--accent:#5ac8fa">12 – 15 October · 3 nights</div>
+    <div class="eyebrow r" style="--accent:#5ac8fa">13 – 16 October · 3 nights</div>
     <h1 class="r"><span class="grad" style="--c1:#9be7ff;--c2:#2e7bff">Busan.</span></h1>
     <p class="sub r">Beaches, harbour markets and hillside villages. Arriving at 300 km/h on the KTX.</p>
     <div class="facts r">
       <div class="fact"><b>부산</b><span>Port city</span></div>
-      <div class="fact"><b>~2.5h</b><span>KTX from Seoul</span></div>
+      <div class="fact"><b>~30 min</b><span>KTX from Gyeongju</span></div>
       <div class="fact"><b>3</b><span>Stay options</span></div>
     </div>
   </section>
 
-  <!-- 7. Busan stays -->
+  <!-- 9. Busan stays -->
   <section class="slide" style="--g1:#0040b0;--g2:#009a94;--accent:#5ac8fa">
     <div class="eyebrow r">Where to stay · Busan</div>
     <h2 class="r">By the sea.</h2>
     <div class="r" data-stays="busan"></div>
   </section>
 
-  <!-- 8. Jeju -->
+  <!-- 10. Jeju -->
   <section class="slide city-hero" style="--g1:#ff7a00;--g2:#2fb35b;">
-    <div class="eyebrow r" style="--accent:#ffb340">15 – 18 October · 3 nights</div>
+    <div class="eyebrow r" style="--accent:#ffb340">16 – 19 October · 3 nights</div>
     <h1 class="r"><span class="grad" style="--c1:#ffd27a;--c2:#4cd964">Jeju.</span></h1>
     <p class="sub r">Volcanic island. Tangerine groves, lava tubes and waterfalls that fall straight into the sea.</p>
     <div class="facts r">
@@ -363,16 +385,16 @@
     </div>
   </section>
 
-  <!-- 9. Jeju stays -->
+  <!-- 11. Jeju stays -->
   <section class="slide" style="--g1:#c45a00;--g2:#1f8a45;--accent:#ffb340">
     <div class="eyebrow r">Where to stay · Jeju</div>
     <h2 class="r">Island time.</h2>
     <div class="r" data-stays="jeju"></div>
   </section>
 
-  <!-- 10. Hong Kong -->
+  <!-- 12. Hong Kong -->
   <section class="slide city-hero" style="--g1:#ff2d55;--g2:#ffb300;">
-    <div class="eyebrow r" style="--accent:#ff6482">18 – 22 October · 4 nights</div>
+    <div class="eyebrow r" style="--accent:#ff6482">19 – 23 October · 4 nights</div>
     <h1 class="r"><span class="grad" style="--c1:#ff8aa0;--c2:#ffcc4d">Hong Kong.</span></h1>
     <p class="sub r">The encore. Skyline, dim sum, a ferry to Macau and a day at Disneyland.</p>
     <div class="facts r">
@@ -382,28 +404,28 @@
     </div>
   </section>
 
-  <!-- 11. HK stays -->
+  <!-- 13. HK stays -->
   <section class="slide" style="--g1:#c4153b;--g2:#c48a00;--accent:#ff6482">
     <div class="eyebrow r">Where to stay · Hong Kong</div>
     <h2 class="r">Above the skyline.</h2>
     <div class="r" data-stays="hkg"></div>
   </section>
 
-  <!-- 12. Experiences -->
+  <!-- 14. Experiences -->
   <section class="slide" style="--g1:#6a3bff;--g2:#ff375f;">
     <div class="eyebrow r" style="--accent:#ff9ac1">Experiences</div>
     <h2 class="r">Beyond the cities.</h2>
     <div class="exps r" id="exps"></div>
   </section>
 
-  <!-- 13. Pricing -->
+  <!-- 15. Pricing -->
   <section class="slide" style="--g1:#0a84ff;--g2:#30d158;">
     <div class="eyebrow r" style="--accent:#64d2ff">The investment</div>
     <h2 class="r">Two ways to go.</h2>
     <div class="tiers r" id="tiers"></div>
   </section>
 
-  <!-- 14. Close -->
+  <!-- 16. Close -->
   <section class="slide hero" style="--g1:#ff2d78;--g2:#5e3bff;">
     <div class="eyebrow r" style="--accent:#ff9ac1">October 2027</div>
     <h1 class="r"><span class="grad" style="--c1:#fff;--c2:#b49cff">See you<br>in Seoul.</span></h1>
@@ -427,32 +449,36 @@
 
   const STAYS = {
     seoul: [
-      { id: "leCollective", type: "Hotel", name: "Le Collective Gangnam Sac Roium", meta: "4 rooms · Gangnam", price: 12500, url: bk("le-collective-seocho-atelier", "kr", "2027-10-08", "2027-10-12") },
-      { id: "theLink", type: "Hotel", name: "The Link Seoul, A Tribute Portfolio Hotel", meta: "4 rooms · Marriott Tribute", price: 14000, url: bk("the-link-seoul-a-tribute-portfolio", "kr", "2027-10-08", "2027-10-12") },
-      { id: "amanti", type: "Hotel", name: "Amanti Hotel Seoul Hongdae", meta: "4 rooms · Breakfast included", price: 15000, url: bk("amanti-seoul", "kr", "2027-10-08", "2027-10-12") },
-      { id: "seoulAirbnb", type: "Airbnb", name: "Seoul Apartment", meta: "5 beds · Whole place", price: 3375, url: ab("1812277921627569667", "2027-10-08", "2027-10-12") },
+      { id: "leCollective", type: "Hotel", name: "Le Collective Gangnam Sac Roium", meta: "4 rooms · Gangnam", price: 12500, url: bk("le-collective-seocho-atelier", "kr", "2027-10-06", "2027-10-10") },
+      { id: "theLink", type: "Hotel", name: "The Link Seoul, A Tribute Portfolio Hotel", meta: "4 rooms · Marriott Tribute", price: 14000, url: bk("the-link-seoul-a-tribute-portfolio", "kr", "2027-10-06", "2027-10-10") },
+      { id: "amanti", type: "Hotel", name: "Amanti Hotel Seoul Hongdae", meta: "4 rooms · Breakfast included", price: 15000, url: bk("amanti-seoul", "kr", "2027-10-06", "2027-10-10") },
+      { id: "seoulAirbnb", type: "Airbnb", name: "Seoul Apartment", meta: "5 beds · Whole place", price: 3375, url: ab("1812277921627569667", "2027-10-06", "2027-10-10") },
+    ],
+    gyeongju: [
+      { id: "gyeongjuAirbnb", type: "Airbnb", name: "Gyeongju Stay", meta: "4 beds · Whole place", price: 3000, url: ab("1298462696133938876", "2027-10-10", "2027-10-13") },
     ],
     busan: [
-      { id: "lotte", type: "Hotel", name: "Lotte Hotel Busan", meta: "4 rooms · Seomyeon", price: 10000, url: bk("lotte-busan", "kr", "2027-10-12", "2027-10-15") },
-      { id: "avani", type: "Hotel", name: "Avani Central Busan", meta: "4 rooms · Central", price: 5000, url: bk("avani-central-busan", "kr", "2027-10-12", "2027-10-15") },
-      { id: "busanAirbnb", type: "Airbnb", name: "Busan Apartment", meta: "5 beds · Whole place", price: 2000, url: ab("1580151214645629376", "2027-10-12", "2027-10-15") },
+      { id: "lotte", type: "Hotel", name: "Lotte Hotel Busan", meta: "4 rooms · Seomyeon", price: 10000, url: bk("lotte-busan", "kr", "2027-10-13", "2027-10-16") },
+      { id: "avani", type: "Hotel", name: "Avani Central Busan", meta: "4 rooms · Central", price: 5000, url: bk("avani-central-busan", "kr", "2027-10-13", "2027-10-16") },
+      { id: "busanAirbnb", type: "Airbnb", name: "Busan Apartment", meta: "5 beds · Whole place", price: 2000, url: ab("1580151214645629376", "2027-10-13", "2027-10-16") },
     ],
     jeju: [
-      { id: "grabel", type: "Hotel", name: "Grabel Hotel Jeju", meta: "4 rooms", price: 4500, url: bk("grabel-jeju", "kr", "2027-10-15", "2027-10-18") },
-      { id: "jejuAirbnb1", type: "Airbnb", name: "Jeju Stay I", meta: "6 beds · Whole place", price: 5000, url: ab("1624412993310263755", "2027-10-15", "2027-10-18") },
-      { id: "jejuAirbnb2", type: "Airbnb", name: "Jeju Stay II", meta: "4 beds · Whole place", price: 3500, url: ab("1134311735716501024", "2027-10-15", "2027-10-18") },
+      { id: "grabel", type: "Hotel", name: "Grabel Hotel Jeju", meta: "4 rooms", price: 4500, url: bk("grabel-jeju", "kr", "2027-10-16", "2027-10-19") },
+      { id: "jejuAirbnb1", type: "Airbnb", name: "Jeju Stay I", meta: "6 beds · Whole place", price: 5000, url: ab("1624412993310263755", "2027-10-16", "2027-10-19") },
+      { id: "jejuAirbnb2", type: "Airbnb", name: "Jeju Stay II", meta: "4 beds · Whole place", price: 3500, url: ab("1134311735716501024", "2027-10-16", "2027-10-19") },
     ],
     hkg: [
-      { id: "parkLane", type: "Hotel", name: "The Park Lane Hong Kong", meta: "4 rooms · Causeway Bay", price: 16000, url: bk("the-park-lane-hong-kong", "hk", "2027-10-18", "2027-10-22") },
-      { id: "hari", type: "Hotel", name: "The Hari Hong Kong", meta: "4 rooms · Vignette Collection", price: 18125, url: bk("vignette-collection-the-hari-hong-kong", "hk", "2027-10-18", "2027-10-22") },
+      { id: "parkLane", type: "Hotel", name: "The Park Lane Hong Kong", meta: "4 rooms · Causeway Bay", price: 16000, url: bk("the-park-lane-hong-kong", "hk", "2027-10-19", "2027-10-23") },
+      { id: "hari", type: "Hotel", name: "The Hari Hong Kong", meta: "4 rooms · Vignette Collection", price: 18125, url: bk("vignette-collection-the-hari-hong-kong", "hk", "2027-10-19", "2027-10-23") },
     ],
   };
 
   const LEGS = [
-    { date: "07 Oct", from: "JNB", to: "ICN", carrier: "Etihad Airways · return, HKG → JNB on 22 Oct", price: 17700, main: true },
-    { date: "12 Oct", from: "Seoul", to: "Busan", carrier: "KTX high-speed rail", price: 1000 },
-    { date: "15 Oct", from: "Busan", to: "Jeju", carrier: "Korean Air", price: 1500 },
-    { date: "18 Oct", from: "Jeju", to: "HKG", carrier: "Hong Kong Express", price: 1800 },
+    { date: "05 Oct", from: "JNB", to: "ICN", carrier: "Singapore Airlines · return HKG → SIN → JNB on 23 Oct, long layover in Singapore", price: 15500, main: true },
+    { date: "10 Oct", from: "Seoul", to: "Gyeongju", carrier: "KTX high-speed rail", price: 600 },
+    { date: "13 Oct", from: "Gyeongju", to: "Busan", carrier: "KTX high-speed rail", price: 200 },
+    { date: "16 Oct", from: "Busan", to: "Jeju", carrier: "Korean Air", price: 1500 },
+    { date: "19 Oct", from: "Jeju", to: "HKG", carrier: "Hong Kong Express", price: 1800 },
   ];
 
   const EXPS = [
@@ -462,11 +488,11 @@
   ];
 
   const TIERS = [
-    { key: "value", label: "Value", picks: { seoul: "seoulAirbnb", busan: "busanAirbnb", jeju: "jejuAirbnb2", hkg: "parkLane" } },
-    { key: "featured", label: "Mid-tier", picks: { seoul: "leCollective", busan: "avani", jeju: "jejuAirbnb1", hkg: "hari" } },
+    { key: "value", label: "Value", picks: { seoul: "seoulAirbnb", gyeongju: "gyeongjuAirbnb", busan: "busanAirbnb", jeju: "jejuAirbnb2", hkg: "parkLane" } },
+    { key: "featured", label: "Mid-tier", picks: { seoul: "leCollective", gyeongju: "gyeongjuAirbnb", busan: "avani", jeju: "jejuAirbnb1", hkg: "hari" } },
   ];
 
-  const CITY_NAMES = { seoul: "Seoul", busan: "Busan", jeju: "Jeju", hkg: "Hong Kong" };
+  const CITY_NAMES = { seoul: "Seoul", gyeongju: "Gyeongju", busan: "Busan", jeju: "Jeju", hkg: "Hong Kong" };
   const rand = n => "R" + n.toLocaleString("en-ZA").replace(/[\u00a0\u202f,]/g, " ");
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   // Phone in-app viewers (WhatsApp, Files, Mail) silently block new-tab links.
